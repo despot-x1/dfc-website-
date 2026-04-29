@@ -1,33 +1,33 @@
-# ðŸ— DFC â€” Danish Fried Chicken
+# 🍗 DFC — Danish Fried Chicken
 
 > **Crispy. Juicy. Danish Style.**  
 > A full-featured food ordering website built with pure HTML, CSS & JavaScript.
 
-ðŸŒ **Live Site:** [despot-x1.github.io/dfc-website](https://despot-x1.github.io/dfc-website)
+🌐 **Live Site:** [despot-x1.github.io/dfc-website](https://despot-x1.github.io/dfc-website)
 
 ---
 
-## ðŸ“¸ About
+## 📸 About
 
-DFC is a modern, mobile-friendly restaurant website for Danish Fried Chicken â€” a fried chicken brand based in India. Customers can browse the menu, add items to cart, apply coupons, place orders, and track delivery in real time.
-
----
-
-## âœ¨ Features
-
-- ðŸ  **Home Page** â€” Hero section, deals, testimonials & footer
-- ðŸ— **Full Menu** â€” Browse by category with search & filter
-- ðŸ›’ **Cart Sidebar** â€” Add/remove items, quantity controls, coupon codes
-- ðŸ“¦ **Checkout** â€” Delivery details + payment (COD / UPI / Card)
-- âœ… **Payment Success** â€” Animated order confirmation with confetti
-- ðŸ“ **Order Tracking** â€” Live step-by-step delivery status
-- ðŸ‘¤ **Auth** â€” Login & Sign Up with order history
-- ðŸ”” **Product Popup** â€” Smooth slide-up modal when tapping any item
-- ðŸ“± **Fully Responsive** â€” Works on mobile, tablet & desktop
+DFC is a modern, mobile-friendly restaurant website for Danish Fried Chicken — a fried chicken brand based in India. Customers can browse the menu, add items to cart, apply coupons, place orders, and track delivery in real time.
 
 ---
 
-## ðŸ› ï¸ Tech Stack
+## ✨ Features
+
+- 🏠 **Home Page** — Hero section, deals, testimonials & footer
+- 🍗 **Full Menu** — Browse by category with search & filter
+- 🛒 **Cart Sidebar** — Add/remove items, quantity controls, coupon codes
+- 📦 **Checkout** — Delivery details + payment (COD / UPI / Card)
+- ✅ **Payment Success** — Animated order confirmation with confetti
+- 📍 **Order Tracking** — Live step-by-step delivery status
+- 👤 **Auth** — Login & Sign Up with order history
+- 🔔 **Product Popup** — Smooth slide-up modal when tapping any item
+- 📱 **Fully Responsive** — Works on mobile, tablet & desktop
+
+---
+
+## 🛠️ Tech Stack
 
 | Technology | Usage |
 |---|---|
@@ -41,47 +41,47 @@ DFC is a modern, mobile-friendly restaurant website for Danish Fried Chicken â�
 
 ---
 
-## ðŸš€ Getting Started
+## 🚀 Getting Started
 
 ### View locally
 Just open the file in any browser:
 ```
-index.html â†’ right click â†’ Open with â†’ Chrome / Firefox
+index.html → right click → Open with → Chrome / Firefox
 ```
 
 ### Deploy
-Hosted free on **GitHub Pages** â€” any push to `main` branch auto-deploys.
+Hosted free on **GitHub Pages** — any push to `main` branch auto-deploys.
 
 ---
 
-## ðŸ“ Project Structure
+## 📁 Project Structure
 
 ```
 dfc-website/
-â””â”€â”€ index.html      â† entire website (single file)
-â””â”€â”€ README.md       â† this file
+└── index.html      ← entire website (single file)
+└── README.md       ← this file
 ```
 
 ---
 
-## ðŸŽ¨ Brand Colors
+## 🎨 Brand Colors
 
 | Color | Hex |
 |---|---|
-| ðŸ”´ Brand Red | `#C8102E` |
-| ðŸŸ¡ Gold | `#F5A623` |
-| âš« Black | `#0A0A0A` |
-| âšª White | `#FFFFFF` |
+| 🔴 Brand Red | `#C8102E` |
+| 🟡 Gold | `#F5A623` |
+| ⚫ Black | `#0A0A0A` |
+| ⚪ White | `#FFFFFF` |
 
 ---
 
-## ðŸ’³ Demo Coupon
+## 💳 Demo Coupon
 
 Use code **`CRISPY20`** at checkout for 20% off!
 
 ---
 
-## ðŸ” Demo Login
+## 🔐 Demo Login
 
 | Role | Email | Password |
 |---|---|---|
@@ -90,8 +90,8 @@ Use code **`CRISPY20`** at checkout for 20% off!
 
 ---
 
-## ðŸ“ž Contact
+## 📞 Contact
 
 **DFC Danish Fried Chicken**  
-Made with â¤ï¸ in India  
-Â© 2026 DFC. All rights reserved.
+Made with ❤️ in India  
+© 2026 DFC. All rights reserved.
